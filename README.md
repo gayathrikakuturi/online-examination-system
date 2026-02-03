@@ -38,7 +38,7 @@ The application simulates a real **CBT (Computer Based Test)** environment with 
 
 ## 📂 Project Structure
 
-
+```text
 online-examination-system/
 │
 ├── index.html
@@ -62,7 +62,7 @@ online-examination-system/
 │   │   ├── storage.js
 │   │   └── timer.js
 
-
+```
 
 ---
 
